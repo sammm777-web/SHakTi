@@ -1,1 +1,0 @@
-SHakti backend application files.
