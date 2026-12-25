@@ -1,0 +1,19 @@
+
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Generated application data
+backend/data/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Debug logs
+*.log
+npm-debug.log*
